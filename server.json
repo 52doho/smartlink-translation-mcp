@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.52doho/smartlink-translation",
+  "title": "北京智通翻译有限公司",
+  "description": "Translation requirements, estimates, declaration checks, and redacted order status.",
+  "repository": {
+    "url": "https://github.com/52doho/smartlink-translation-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://zhityun.com/developers",
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.zhityun.com/api/mcp",
+      "headers": [
+        {
+          "name": "X-Agent-Platform-Key",
+          "description": "Optional platform key for agent builders sharing outbound IPs (not required for normal usage).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

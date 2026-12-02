@@ -1,0 +1,21 @@
+# Smithery remote MCP configuration (https://smithery.ai)
+name: smartlink-translation
+displayName: 北京智通翻译有限公司
+description: >-
+  Hosted remote MCP server for immigration document translation (USCIS, UKVI,
+  IRCC, Australian Home Affairs, INZ, Singapore ICA, Ireland ISD, US NVC):
+  authority requirements, CNY price-range estimates with quote handoff links,
+  in-memory translator declaration checks, and redacted order status.
+homepage: https://zhityun.com/developers
+transport:
+  type: streamable-http
+  url: https://api.zhityun.com/api/mcp
+authentication:
+  required: false
+  optionalHeader: X-Agent-Platform-Key
+tags:
+  - translation
+  - immigration
+  - uscis
+  - certified-translation
+  - mcp
